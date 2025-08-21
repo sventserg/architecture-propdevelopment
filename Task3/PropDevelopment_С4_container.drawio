@@ -1,6 +1,6 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.1.0">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.1.1">
   <diagram name="Страница — 1" id="AA9cZ-glA_Fp__WyKTjR">
-    <mxGraphModel dx="5178" dy="3400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2633" dy="944" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -632,7 +632,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="aXuO093RSOAC0-xcXAIS-20" value="[REST, WS]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="aXuO093RSOAC0-xcXAIS-7" vertex="1" connectable="0">
+        <mxCell id="aXuO093RSOAC0-xcXAIS-20" value="[REST, TLS]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="aXuO093RSOAC0-xcXAIS-7" vertex="1" connectable="0">
           <mxGeometry x="0.1018" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
@@ -640,7 +640,7 @@
         <mxCell id="aXuO093RSOAC0-xcXAIS-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=classic;startFill=1;" parent="1" source="aXuO093RSOAC0-xcXAIS-4" target="aXuO093RSOAC0-xcXAIS-6" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="aXuO093RSOAC0-xcXAIS-19" value="[REST, WS]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="aXuO093RSOAC0-xcXAIS-8" vertex="1" connectable="0">
+        <mxCell id="aXuO093RSOAC0-xcXAIS-19" value="[REST, TLS]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="aXuO093RSOAC0-xcXAIS-8" vertex="1" connectable="0">
           <mxGeometry x="0.2734" y="-1" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
